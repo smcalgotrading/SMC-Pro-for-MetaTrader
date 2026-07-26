@@ -1,0 +1,32 @@
+# MetaTrader compiled artifacts and local state
+*.ex4
+*.ex5
+*.log
+*.set
+*.chr
+*.hst
+*.fxt
+*.csv
+*.json
+*.env
+*.ini
+*.dat
+*.bin
+*.model
+*.pkl
+*.joblib
+
+# Private/internal directories
+private/
+production/
+runtime/
+datasets/
+models/
+logs/
+config/local/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
