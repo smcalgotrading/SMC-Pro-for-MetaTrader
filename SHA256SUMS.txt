@@ -1,0 +1,2 @@
+29932b2038744ed2bba0fdde2bc9f232c82ea816bb2fc30bc59c3181fffa9ce0  MQL4/Experts/SMC_Pro_Public_Demo.mq4
+2264faf7721b4e72a65a07eada68431d959f5f037ab2aa11841152e59fff7563  images/public-demo-preview.png
