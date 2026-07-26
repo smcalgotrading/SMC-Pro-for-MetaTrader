@@ -262,6 +262,22 @@ It does **not** publicly include:
 
 The setup configuration panel, load-set engine, and automated execution logic are part of a private, actively used research and trading environment.
 
+
+## Public Demo
+
+A clean-room, interface-only public demonstration of SMC Pro for MetaTrader 4 is available in this repository.
+
+The demo presents synthetic multi-timeframe market-structure states, currency-strength values, watchlist information, session context, risk-management panels, and dataset/ML workflow status.
+
+It does not include proprietary SMC calculations, real trading signals, order execution, dataset generation, CSV export, machine-learning models, private indicators, network access, DLL integration, or production trading logic.
+
+[View public demo documentation](PUBLIC_DEMO.md)
+
+[View the public MQL4 source](MQL4/Experts/SMC_Pro_Public_Demo.mq4)
+
+![SMC Pro for MetaTrader Public Demo](images/public-demo-preview.png)
+
+
 ## Risk Disclaimer
 This project is provided for analysis, system design presentation, workflow support, research, and trade execution purposes only. It does not constitute financial advice, investment advice, or a guarantee of trading performance. Trading leveraged financial markets involves substantial risk. All trading decisions and outcomes, whether manual or automated, remain the responsibility of the user.
 
